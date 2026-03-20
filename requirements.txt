@@ -1,0 +1,3 @@
+# Editable install with no version control (etl-tool==0.1)
+-e /Users/tarjaniverma/python_de
+PyYAML==6.0.3

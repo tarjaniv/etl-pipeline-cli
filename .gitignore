@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+etl_tool.egg-info/
+data/output.csv
+
